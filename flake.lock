@@ -138,11 +138,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1796619730,
+        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
         "type": "github"
       },
       "original": {
@@ -230,11 +230,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796417538,
-        "narHash": "sha256-bu7FNIKaGFXONotzu/EQE+XRt8/dFow72mUDna9MkEI=",
+        "lastModified": 1796603633,
+        "narHash": "sha256-0mrA+l8ZfEjT/VY3ozaYtUOHfixZVw0qonpAAXauEzE=",
         "ref": "refs/heads/main",
-        "rev": "a6a518a1a789a7e6fcc6fecaa76bb57420f7f329",
-        "revCount": 8259,
+        "rev": "06566cc08020e22ada2c1e9759afc8488d5ea24e",
+        "revCount": 8263,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
@@ -503,11 +503,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796525482,
-        "narHash": "sha256-tBU01U4strQiZdyREKbHyNpVVuzfDZ3+eaUkja+A3mI=",
+        "lastModified": 1796606491,
+        "narHash": "sha256-YhYWpfioR9hCv0RNZTwewnyUK0/ruP3zRmQ7wctCSTQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e155c0251757310b6e327168e99feb40543989e1",
+        "rev": "cb0825c061d17a0112b0dadcf49b680a896fefc4",
         "type": "github"
       },
       "original": {
@@ -595,11 +595,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796120470,
-        "narHash": "sha256-jvgVTooJlBasvZwsf8sRKxs9/OYAa8tpRJgW92SffKI=",
+        "lastModified": 1796562189,
+        "narHash": "sha256-0k9qDhBBmtW00gO8/4ad3su0YPDkk+fj4J8Dkh0DV+M=",
         "owner": "Gerg-L",
         "repo": "spicetify-nix",
-        "rev": "c0113b3f4453fa7fce07ca27f881dce2669de2db",
+        "rev": "a14e0837b28bfcb8ba2fffde0f8d74a114a54cc9",
         "type": "github"
       },
       "original": {
