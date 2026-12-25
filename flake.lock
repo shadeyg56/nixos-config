@@ -231,11 +231,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1798051110,
-        "narHash": "sha256-RMA9vL2QRRUfrGJa42OhVGzmPOuY5im1Lxi3CsNIHmI=",
+        "lastModified": 1798152127,
+        "narHash": "sha256-BQbQeN1Uwx3+oYNDj3/NcqZpyIRJ3ZQYdFfaq8yXc6g=",
         "ref": "refs/heads/main",
-        "rev": "350939a4466d684e1f437ecd3e18691e34b5bfb5",
-        "revCount": 8547,
+        "rev": "eb2e20647629e210ea5e8add5a05ebc103a3fdd8",
+        "revCount": 8553,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/hyprwm/Hyprland"
@@ -553,11 +553,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1798068300,
-        "narHash": "sha256-gQyrbvlxBSmtljjImLfVQ4Lwve2byQSWufjuZJlOPIM=",
+        "lastModified": 1798086939,
+        "narHash": "sha256-Mc6ANAQnCVw3upnHWRe4lQ5E3GE7q3Y3ANIU4fvZTJ0=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "4365aeb21ac258ef204a20bb47ad3c797ffdca85",
+        "rev": "6303457f2fb12eb269851596f8f82b0a5997de1d",
         "type": "github"
       },
       "original": {
